@@ -7,13 +7,7 @@
   <a href="https://www.linkedin.com/in/seanesla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-## 🛠️ Tech I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,threejs,nodejs,vite,html,css,git" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind, Three.js, Node.js, Vite, HTML, CSS, Git">
-</p>
-
-## 🚀 Projects
+## projects...
 
 📚 **[cram.fyi](https://github.com/bayshores/cram.fyi)**<br>
 Local flashcard app that turns class material into flashcards and quizzes. It rewords cards when they come back, so you learn the idea instead of the exact wording.<br>
