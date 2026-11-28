@@ -1,7 +1,5 @@
-<h1 align="center">Hi, I'm Sean 👋</h1>
-
 <p align="center">
-  🎓 Student at UC San Diego &nbsp;·&nbsp; 🗺️ ITS Software Engineer on the GIS team at UCSD
+  🎓 ucsd cs student &nbsp;
 </p>
 
 <p align="center">
